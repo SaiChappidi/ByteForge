@@ -135,6 +135,3 @@ This is a single-process local teaching implementation. It binds to loopback onl
 - The checkout controls are a demo only. No real payment processor is contacted and no actual charge occurs.
 - No user-provided external source code or product feeds are included. The visual direction adapts the public Peak template's dark/light contrast, editorial oversized typography, sparse product grid, and bold product hero to PC hardware. It does not copy the template's source files or imagery.
 
-## AI-use disclosure
-
-OpenAI Codex in ChatGPT Work Mode was used to draft this implementation, tests, report, and prompt log. The student is responsible for reviewing and verifying the deliverables. The included prompt log records the project instructions and follow-ups used in this session; the final review and test outcome are recorded in `REPORT.md`.
